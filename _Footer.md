@@ -1,0 +1,1 @@
+This project is not affiliated with [Scratch](https://scratch.mit.edu), including but not limited to [The Scratch team](https://scratch.mit.edu/credits) and [The Lifelong kindergarten group](https://www.media.mit.edu/groups/lifelong-kindergarten/overview/).
